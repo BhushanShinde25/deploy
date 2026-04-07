@@ -1,0 +1,10 @@
+{
+  "ssh": {
+    "host": "YOUR_DEV_SERVER_HOST",
+    "port": 7010,
+    "username": "YOUR_SSH_USERNAME",
+    "password": "YOUR_SSH_PASSWORD"
+  },
+  "npmToken": "YOUR_NPM_REGISTRY_TOKEN",
+  "projectsRoot": "/var/www/html"
+}

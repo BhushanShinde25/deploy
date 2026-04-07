@@ -1,0 +1,17 @@
+{
+  "servers": {
+    "deploy-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/../deploy-mcp/dist/index.js"],
+      "env": {
+        "DEPLOY_SSH_HOST": "YOUR_DEV_SERVER_HOST",
+        "DEPLOY_SSH_PORT": "7010",
+        "DEPLOY_SSH_USER": "YOUR_SSH_USERNAME",
+        "DEPLOY_SSH_PASS": "YOUR_SSH_PASSWORD",
+        "DEPLOY_NPM_TOKEN": "YOUR_NPM_REGISTRY_TOKEN",
+        "DEPLOY_PROJECTS_ROOT": "/var/www/html"
+      }
+    }
+  }
+}
